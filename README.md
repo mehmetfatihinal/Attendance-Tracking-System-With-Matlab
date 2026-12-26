@@ -1,16 +1,16 @@
 # Attendance-Tracking-System-With-Matlab
 
-MATLAB üzerinde yüz tespiti (`vision.CascadeObjectDetector`) ve önceden eğitilmiş derin öğrenme modeli kullanarak otomatik yoklama kaydı oluşturan sistem.
+Automated attendance tracking system in MATLAB using face detection (`vision.CascadeObjectDetector`) and a pre-trained deep learning model.
 
-## Dosyalar
+## Files
 
-- `model.m` — Tek görüntü üzerinden yüz tespiti ve Excel/CSV yoklama kaydı
-- `goruntuisleme.m`, `goruntuislemeresim.m` — Görüntü işleme betikleri
-- `DerinYoklamaModeli.mat`, `DerinYoklamaModeli2.mat` — Eğitilmiş model dosyaları
-- `YoklamaListesi.csv` — Örnek yoklama listesi
+- `model.m` — Single-image face detection and Excel/CSV attendance logging
+- `goruntuisleme.m`, `goruntuislemeresim.m` — Image processing scripts
+- `DerinYoklamaModeli.mat`, `DerinYoklamaModeli2.mat` — Trained deep learning model files
+- `YoklamaListesi.csv` — Sample attendance roster
 
-## Çalıştırma
+## Running
 
-1. MATLAB içinde proje klasörünü çalışma dizini olarak aç.
-2. `model.m` içindeki `resimYolu` değişkenini kendi test görseline göre güncelle.
-3. `model` komutunu çalıştır.
+1. Open the project folder as the current working directory in MATLAB.
+2. Update the `resimYolu` variable in `model.m` to point to your test image.
+3. Run the `model` command.
